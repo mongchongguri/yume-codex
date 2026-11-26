@@ -34,6 +34,7 @@ Use the shared rules for comments, reporting, and general coding conventions.
 - Version selection: `.codex/common/rules/versioning.md`
 - Encoding and text integrity: `.codex/common/rules/encoding.md`
 - User-facing text in projects using i18n: `.codex/common/rules/i18n.md`
+- Dummy data visibility: `.codex/common/rules/dummy-data.md`
 - Build progress reporting: `.codex/common/rules/build-progress.md`
 - Frontend decisions: `.codex/common/rules/frontend-decisions.md`
 - Responsive CSS: `.codex/common/rules/frontend/responsive-css.md`
