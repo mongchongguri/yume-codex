@@ -49,6 +49,7 @@ const REQUIRED_PATHS = [
   ".codex/skills/expo-release-test/agents/openai.yaml",
   ".codex/skills/git/SKILL.md",
   ".codex/skills/git/agents/openai.yaml",
+  ".codex/skills/update-yume-codex/SKILL.md",
   ".codex/skills/icon-image/SKILL.md",
   ".codex/skills/icon-image/agents/openai.yaml",
   ".codex/skills/icon-image/references/implementation.md",

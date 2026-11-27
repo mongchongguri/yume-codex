@@ -401,7 +401,9 @@ Safety:
 
 ## Update Flow
 
-When the harness repository adds new rules or skills, apply them with:
+Ask Codex to check for a yume-codex update or to check and apply it. The bundled `update-yume-codex` skill checks the upstream commit and project harness before applying updates. In the yume-codex source checkout, it uses a Git fast-forward.
+
+To apply updates manually, run:
 
 ```bash
 yume-codex update

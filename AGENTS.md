@@ -10,6 +10,10 @@ Follow the reporting workflow for work start, progress updates, and completion r
 
 - `.codex/common/rules/report.md`
 
+## Harness Updates
+
+When the user asks to check for or apply a yume-codex update, follow `.codex/skills/update-yume-codex/SKILL.md`.
+
 ## Project Context
 
 Read the project description when the task depends on project purpose, scope, requirements, architecture, or technical direction. For self-contained bug fixes, copy edits, styling adjustments, and refactors that preserve behavior, use the request and nearby code unless project context is needed to resolve uncertainty.
